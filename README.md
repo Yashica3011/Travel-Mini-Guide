@@ -118,7 +118,7 @@ The project contains PHP files responsible for different functionalities, includ
 - `welcome.php` – Displays the user dashboard and travel destinations.
 - `admin_login.php` – Administrator login page.
 - `add_trip.php` – Handles the addition of new destinations.
-- `edit_trip.php` – Handles destination updates.
+  
 
 Additional files include CSS stylesheets, JavaScript code, and folders for uploaded images.
 
