@@ -145,7 +145,7 @@ The project can be further improved by introducing:
 
 ## 10. Conclusion
 
-Life & Travel Mini Guide is designed to provide a convenient platform for exploring travel destinations and accessing essential travel information. The project demonstrates the practical implementation of frontend development, backend programming, database management, user authentication, and administrator-controlled content management.
+Travel Mini Guide is designed to provide a convenient platform for exploring travel destinations and accessing essential travel information. The project demonstrates the practical implementation of frontend development, backend programming, database management, user authentication, and administrator-controlled content management.
 
 **Project Type:** Web-Based Application  
-**Project Name:** Life & Travel Mini Guide
+**Project Name:** Travel Mini Guide
